@@ -1,5 +1,5 @@
 Here is a schematic to describe the configuration of the problem
-![](https://github.com/simonlegrand/Reflector_1D_julia/image/schema.png)
+![](https://github.com/simonlegrand/Reflector_1D_julia/blob/master/image/schema.png)
 
 # Parameters
 For instance, all the parameters have to be set directly in the reflector_1D_v0.1.jl file.

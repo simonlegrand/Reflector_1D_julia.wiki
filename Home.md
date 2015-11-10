@@ -10,3 +10,10 @@ Their denomination is the following:
 + target_plane_box : Target plane support
 + e_xi : Unit vector of the target plane
 + n_plan : Orthogonal vector of the target plane. Its norm is the distance from the reflector
+
+# Run the program
+
+Launch julia in your git repository and then type
+``` sh
+include("reflector_1D_v0.1.jl")
+```
